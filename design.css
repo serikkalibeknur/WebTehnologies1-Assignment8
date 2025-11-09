@@ -1,0 +1,58 @@
+:root{
+  --brand-color: #2a8f6f;
+  --accent: #1f7a59;
+  --muted: #6c757d;
+  --bg: #ffffff;
+  --dark: #111;
+}
+
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--dark);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.logo-img{
+  width:42px;
+  height:42px;
+  object-fit:cover;
+  border-radius:6px;
+}
+.brand-title{
+  font-weight:700;
+  color: var(--brand-color);
+  font-size:1.15rem;
+}
+
+.hero{
+  background: linear-gradient(180deg, rgba(42,143,111,0.05), rgba(42,143,111,0.02));
+}
+
+.card{
+  border-radius: 12px;
+}
+
+.site-footer{
+  border-top: 4px solid rgba(255,255,255,0.03);
+}
+
+.gallery-item img{
+  cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.gallery-item img:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 767px){
+  .brand-title{ font-size:1rem; }
+  .hero .display-5{ font-size:1.6rem; }
+}
+
+input:invalid, textarea:invalid{
+  box-shadow: 0 0 0 0.125rem rgba(255,0,0,0.06);
+}
+
+.text-muted { color: var(--muted) !important; }

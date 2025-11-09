@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nature — Contact</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="home.html">
+          <img src="images\logo.webp" alt="Nature logo" class="me-2 logo-img" />
+          <span class="brand-title">Nature</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="articles.html">Articles</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p class="lead">Have a question? Send us a message.</p>
+
+      <div class="row">
+        <div class="col-lg-8">
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your name</label>
+              <input type="text" id="name" class="form-control" required>
+              <div class="invalid-feedback">Please enter your name (min 2 characters).</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" class="form-control" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" rows="5" class="form-control" required></textarea>
+              <div class="invalid-feedback">Message must be at least 10 characters.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send</button>
+            <div id="formResult" class="mt-3" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="col-lg-4">
+          <h5>Contact Info</h5>
+          <p>Email: beknurserikkaly@gmail.com</p>
+          <p>Phone: +7 747 240 38 06</p>
+        </aside>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between">
+      <div>&copy; 2025 Nature</div>
+      <div><a href="home.html" class="text-white">Home</a></div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
